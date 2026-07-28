@@ -1,0 +1,20 @@
+h1 {
+    font-size: 5em;
+}
+
+img {
+    width: 75%;
+}
+
+body {
+    background-color: lightpink;
+    color: navy;
+}
+
+div {
+    background-color: rgb(184, 226, 240);
+}
+
+a {
+    text-decoration: none;
+}
